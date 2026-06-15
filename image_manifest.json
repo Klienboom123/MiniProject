@@ -1,0 +1,369 @@
+{
+  "message": "52 completed, 0 still generating.",
+  "results": [
+    {
+      "status": "success",
+      "filename": "butler_bedroom.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdli6vycaica/butler_bedroom.png",
+      "path": "assets/images/butler_bedroom.png",
+      "absolute_path": "/workspace/assets/images/butler_bedroom.png"
+    },
+    {
+      "status": "success",
+      "filename": "storage_4.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdli7cqcaiaq/storage_4.png",
+      "path": "assets/images/storage_4.png",
+      "absolute_path": "/workspace/assets/images/storage_4.png"
+    },
+    {
+      "status": "success",
+      "filename": "storage_5.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdli7picaiaa/storage_5.png",
+      "path": "assets/images/storage_5.png",
+      "absolute_path": "/workspace/assets/images/storage_5.png"
+    },
+    {
+      "status": "success",
+      "filename": "living_room.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdli76acah7a/living_room.png",
+      "path": "assets/images/living_room.png",
+      "absolute_path": "/workspace/assets/images/living_room.png"
+    },
+    {
+      "status": "success",
+      "filename": "master_bedroom.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdljakycaiba/master_bedroom.png",
+      "path": "assets/images/master_bedroom.png",
+      "absolute_path": "/workspace/assets/images/master_bedroom.png"
+    },
+    {
+      "status": "success",
+      "filename": "balcony_3.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdljazqcaibq/balcony_3.png",
+      "path": "assets/images/balcony_3.png",
+      "absolute_path": "/workspace/assets/images/balcony_3.png"
+    },
+    {
+      "status": "success",
+      "filename": "study.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdljbgicaica/study.png",
+      "path": "assets/images/study.png",
+      "absolute_path": "/workspace/assets/images/study.png"
+    },
+    {
+      "status": "success",
+      "filename": "bathroom_3.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdljbtacaiaq/bathroom_3.png",
+      "path": "assets/images/bathroom_3.png",
+      "absolute_path": "/workspace/assets/images/bathroom_3.png"
+    },
+    {
+      "status": "success",
+      "filename": "corridor_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdljtoacaibq/corridor_2.png",
+      "path": "assets/images/corridor_2.png",
+      "absolute_path": "/workspace/assets/images/corridor_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "bathroom_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdljt4qcaica/bathroom_2.png",
+      "path": "assets/images/bathroom_2.png",
+      "absolute_path": "/workspace/assets/images/bathroom_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "balcony_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdljujqcaiaq/balcony_2.png",
+      "path": "assets/images/balcony_2.png",
+      "absolute_path": "/workspace/assets/images/balcony_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "dining_room.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdljuyacah7a/dining_room.png",
+      "path": "assets/images/dining_room.png",
+      "absolute_path": "/workspace/assets/images/dining_room.png"
+    },
+    {
+      "status": "success",
+      "filename": "chef_bedroom.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdljvgycaiba/chef_bedroom.png",
+      "path": "assets/images/chef_bedroom.png",
+      "absolute_path": "/workspace/assets/images/chef_bedroom.png"
+    },
+    {
+      "status": "success",
+      "filename": "corridor_1.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdljvtqcaibq/corridor_1.png",
+      "path": "assets/images/corridor_1.png",
+      "absolute_path": "/workspace/assets/images/corridor_1.png"
+    },
+    {
+      "status": "success",
+      "filename": "inner_corridor.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdljwaqcaica/inner_corridor.png",
+      "path": "assets/images/inner_corridor.png",
+      "absolute_path": "/workspace/assets/images/inner_corridor.png"
+    },
+    {
+      "status": "success",
+      "filename": "corridor_3.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdljwnicaiaq/corridor_3.png",
+      "path": "assets/images/corridor_3.png",
+      "absolute_path": "/workspace/assets/images/corridor_3.png"
+    },
+    {
+      "status": "success",
+      "filename": "right_mid_bedroom.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlkkaqcah7a/right_mid_bedroom.png",
+      "path": "assets/images/right_mid_bedroom.png",
+      "absolute_path": "/workspace/assets/images/right_mid_bedroom.png"
+    },
+    {
+      "status": "success",
+      "filename": "bathroom_1.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlkknicaiba/bathroom_1.png",
+      "path": "assets/images/bathroom_1.png",
+      "absolute_path": "/workspace/assets/images/bathroom_1.png"
+    },
+    {
+      "status": "success",
+      "filename": "guard_bedroom.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlkk2acaibq/guard_bedroom.png",
+      "path": "assets/images/guard_bedroom.png",
+      "absolute_path": "/workspace/assets/images/guard_bedroom.png"
+    },
+    {
+      "status": "success",
+      "filename": "kitchen.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlklgycaica/kitchen.png",
+      "path": "assets/images/kitchen.png",
+      "absolute_path": "/workspace/assets/images/kitchen.png"
+    },
+    {
+      "status": "success",
+      "filename": "storage_3.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlklvqcaiaa/storage_3.png",
+      "path": "assets/images/storage_3.png",
+      "absolute_path": "/workspace/assets/images/storage_3.png"
+    },
+    {
+      "status": "success",
+      "filename": "outer_hall.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlkmcicaiba/outer_hall.png",
+      "path": "assets/images/outer_hall.png",
+      "absolute_path": "/workspace/assets/images/outer_hall.png"
+    },
+    {
+      "status": "success",
+      "filename": "right_bottom_bedroom.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlkmpacaibq/right_bottom_bedroom.png",
+      "path": "assets/images/right_bottom_bedroom.png",
+      "absolute_path": "/workspace/assets/images/right_bottom_bedroom.png"
+    },
+    {
+      "status": "success",
+      "filename": "storage_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlkm3ycaica/storage_2.png",
+      "path": "assets/images/storage_2.png",
+      "absolute_path": "/workspace/assets/images/storage_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "entry_hall.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlkniycaiaq/entry_hall.png",
+      "path": "assets/images/entry_hall.png",
+      "absolute_path": "/workspace/assets/images/entry_hall.png"
+    },
+    {
+      "status": "success",
+      "filename": "balcony_1.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlknvqcaiaa/balcony_1.png",
+      "path": "assets/images/balcony_1.png",
+      "absolute_path": "/workspace/assets/images/balcony_1.png"
+    },
+    {
+      "status": "success",
+      "filename": "butler_bedroom_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlxqpicaiaa/butler_bedroom_2.png",
+      "path": "assets/images/butler_bedroom_2.png",
+      "absolute_path": "/workspace/assets/images/butler_bedroom_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "storage_4_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlxq4acah7a/storage_4_2.png",
+      "path": "assets/images/storage_4_2.png",
+      "absolute_path": "/workspace/assets/images/storage_4_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "storage_5_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlxrjaaaiba/storage_5_2.png",
+      "path": "assets/images/storage_5_2.png",
+      "absolute_path": "/workspace/assets/images/storage_5_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "living_room_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlxrxqcaica/living_room_2.png",
+      "path": "assets/images/living_room_2.png",
+      "absolute_path": "/workspace/assets/images/living_room_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "master_bedroom_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlxseicaiaq/master_bedroom_2.png",
+      "path": "assets/images/master_bedroom_2.png",
+      "absolute_path": "/workspace/assets/images/master_bedroom_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "balcony_3_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlxstacaiaa/balcony_3_2.png",
+      "path": "assets/images/balcony_3_2.png",
+      "absolute_path": "/workspace/assets/images/balcony_3_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "study_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlxs7ycah7a/study_2.png",
+      "path": "assets/images/study_2.png",
+      "absolute_path": "/workspace/assets/images/study_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "bathroom_3_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlxtmyaaiba/bathroom_3_2.png",
+      "path": "assets/images/bathroom_3_2.png",
+      "absolute_path": "/workspace/assets/images/bathroom_3_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "corridor_2_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlydnicaiaa/corridor_2_2.png",
+      "path": "assets/images/corridor_2_2.png",
+      "absolute_path": "/workspace/assets/images/corridor_2_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "bathroom_2_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlyd4aaah7a/bathroom_2_2.png",
+      "path": "assets/images/bathroom_2_2.png",
+      "absolute_path": "/workspace/assets/images/bathroom_2_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "balcony_2_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlyeiycaibq/balcony_2_2.png",
+      "path": "assets/images/balcony_2_2.png",
+      "absolute_path": "/workspace/assets/images/balcony_2_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "dining_room_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlyexicaica/dining_room_2.png",
+      "path": "assets/images/dining_room_2.png",
+      "absolute_path": "/workspace/assets/images/dining_room_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "chef_bedroom_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlyfeacaiaq/chef_bedroom_2.png",
+      "path": "assets/images/chef_bedroom_2.png",
+      "absolute_path": "/workspace/assets/images/chef_bedroom_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "corridor_1_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlyfracaiaa/corridor_1_2.png",
+      "path": "assets/images/corridor_1_2.png",
+      "absolute_path": "/workspace/assets/images/corridor_1_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "inner_corridor_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlyf5ycah7a/inner_corridor_2.png",
+      "path": "assets/images/inner_corridor_2.png",
+      "absolute_path": "/workspace/assets/images/inner_corridor_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "corridor_3_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlygkqcaibq/corridor_3_2.png",
+      "path": "assets/images/corridor_3_2.png",
+      "absolute_path": "/workspace/assets/images/corridor_3_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "right_mid_bedroom_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlyzdicaiaa/right_mid_bedroom_2.png",
+      "path": "assets/images/right_mid_bedroom_2.png",
+      "absolute_path": "/workspace/assets/images/right_mid_bedroom_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "bathroom_1_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlyzqacaiba/bathroom_1_2.png",
+      "path": "assets/images/bathroom_1_2.png",
+      "absolute_path": "/workspace/assets/images/bathroom_1_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "guard_bedroom_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdlyz5acaibq/guard_bedroom_2.png",
+      "path": "assets/images/guard_bedroom_2.png",
+      "absolute_path": "/workspace/assets/images/guard_bedroom_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "kitchen_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdly2jycaica/kitchen_2.png",
+      "path": "assets/images/kitchen_2.png",
+      "absolute_path": "/workspace/assets/images/kitchen_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "storage_3_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdly2wqcaiaq/storage_3_2.png",
+      "path": "assets/images/storage_3_2.png",
+      "absolute_path": "/workspace/assets/images/storage_3_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "outer_hall_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdly3dqaaiaa/outer_hall_2.png",
+      "path": "assets/images/outer_hall_2.png",
+      "absolute_path": "/workspace/assets/images/outer_hall_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "right_bottom_bedroom_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdly3qicaiba/right_bottom_bedroom_2.png",
+      "path": "assets/images/right_bottom_bedroom_2.png",
+      "absolute_path": "/workspace/assets/images/right_bottom_bedroom_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "storage_2_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdly35acaica/storage_2_2.png",
+      "path": "assets/images/storage_2_2.png",
+      "absolute_path": "/workspace/assets/images/storage_2_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "entry_hall_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdly4jycaiaq/entry_hall_2.png",
+      "path": "assets/images/entry_hall_2.png",
+      "absolute_path": "/workspace/assets/images/entry_hall_2.png"
+    },
+    {
+      "status": "success",
+      "filename": "balcony_1_2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1207151/2026-06-07/qdly4wqcaiaa/balcony_1_2.png",
+      "path": "assets/images/balcony_1_2.png",
+      "absolute_path": "/workspace/assets/images/balcony_1_2.png"
+    }
+  ]
+}
